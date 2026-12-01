@@ -18,6 +18,15 @@ Os dados ficam na pasta "data" (arquivo tjsp_audiencias.db), criada ao lado
 do programa. Os backups vão para a pasta "backups". Para levar o sistema
 para outra máquina COM os seus dados, copie a pasta inteira.
 
+=== ATUALIZAR PARA UMA VERSÃO NOVA (sem perder os dados) ===
+1. Feche o sistema (feche a janela preta).
+2. Por segurança, copie a pasta "data" para outro lugar (ex.: pendrive).
+3. Extraia o pacote novo POR CIMA da pasta atual. O pacote não traz a pasta
+   "data", então o banco (data\tjsp_audiencias.db) é preservado.
+   Se preferir extrair em uma pasta nova, copie para ela a pasta "data" da
+   versão anterior, ao lado do "Iniciar-Sistema.bat".
+4. Inicie normalmente. Ajustes no banco, quando houver, são feitos sozinhos.
+
 === ACESSO POR OUTROS COMPUTADORES (rede local) ===
 Para outras pessoas acessarem, elas abrem o navegador em
 http://IP-DESTA-MAQUINA:8080  (ex.: http://192.168.0.10:8080).
